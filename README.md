@@ -2,6 +2,16 @@
 
 # Mon journal de veille
 
+## 30/11/2026 — prévention des attaques XSS.
+
+- **Source** : [attaques XSS.](https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html) — OWASP 
+- **Ce que j'ai appris** : L'expression « Cross-Site Scripting » (XSS) est impropre. À l'origine, ce terme désignait les premières versions de l'attaque, principalement axées sur le vol de données entre sites. Depuis, sa signification s'est élargie pour inclure l'injection de pratiquement n'importe quel type de contenu.
+
+- **Pourquoi c'est utile pour un développeur web** : Pour prévenir les attaques XSS, il est impératif de protéger chaque point d'insertion de données non fiables dans la page.
+
+- **Ce que je vais faire ou vérifier** : 
+
+
 ## 20/11/2026 — Spécifier JavaScript.
 
 - **Source** : [Spécifier JavaScript.](https://tc39.es/) — TC39
@@ -12,6 +22,7 @@
 - **Pourquoi c'est utile pour un développeur web** : pour maintenir et faire évoluer la définition de JavaScript.
 
 - **Ce que je vais faire ou vérifier** : 
+
 
 ## 13/11/2026 — Référence (compatibilité)
 
