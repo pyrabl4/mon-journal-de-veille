@@ -2,6 +2,17 @@
 
 # Mon journal de veille
 
+
+## 04/12/2026 — Cookies et traceurs.
+
+- **Source** : [cookies et traceurs.](https://www.cnil.fr/fr/cookies-et-autres-traceurs/que-dit-la-loi) — cnil 
+- **Ce que j'ai appris** : Cookies et traceurs peuvent être déposés et/ou lus, par exemple lors de la consultation d'un site web, d’une application mobile, ou encore de l'installation ou de l'utilisation d'un logiciel et ce, quel que soit le type de terminal utilisé : ordinateur, smartphone, tablette numérique ou console de jeux vidéo connectée à internet.
+
+- **Pourquoi c'est utile pour un développeur web** : Pour que l'utilisateur doit pouvoir accepter ou refuser le dépôt et/ou la lecture des cookies avec le même degré de simplicité.
+
+- **Ce que je vais faire ou vérifier** : utilisateur doit pouvoir accepter ou refuser le dépôt et/ou la lecture des cookies avec le même degré de simplicité.
+
+
 ## 30/11/2026 — prévention des attaques XSS.
 
 - **Source** : [attaques XSS.](https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html) — OWASP 
