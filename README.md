@@ -27,8 +27,7 @@
 
 - **Source** : [Spécifier JavaScript.](https://tc39.es/) — TC39
 
-- **Ce que j'ai appris** : Le TC39 d'Ecma International est un groupe de développeurs JavaScript, d'implémenteurs, d'universitaires et plus encore, qui collaborent avec la communauté pour maintenir et faire évoluer la définition de JavaScript.
-
+- **Ce que j'ai appris** : Le TC39 d'Ecma International est un groupe de développeurs JavaScript, d'implémenteurs, d'universitaires et plus encore, qui collaborent avec la communauté pour maintenir et faire évoluer la définition de JavaScript.                                                                                                                                                                                                                                                                                                                                                                                              
 
 - **Pourquoi c'est utile pour un développeur web** : pour maintenir et faire évoluer la définition de JavaScript.
 
