@@ -4,7 +4,7 @@
 
 ## 11/12/2026 — Mixed content.
 
-- **Source** : [cookies et traceurs.](https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Mixed_content) — MDN
+- **Source** : [Mixed content.](https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Mixed_content) — MDN
 - **Ce que j'ai appris** : Le contenu mixte d'une page web se divise en deux catégories : le « contenu pouvant être mis à niveau » et le « contenu bloquable ». Les navigateurs doivent automatiquement convertir les requêtes de contenu pouvant être mis à niveau de HTTP en HTTPS et bloquer les requêtes de contenu bloquable.
 
 Cette approche garantit que tout contenu dans un contexte sécurisé est soit chargé via un canal sécurisé, soit bloqué, ce qui est plus sûr pour les utilisateurs que d'afficher un mélange de contenu sécurisé et non sécurisé, et moins perturbateur que de rendre les pages Web inutilisables en bloquant absolument tout le contenu non sécurisé.
